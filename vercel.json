@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/"
+    }
+  ],
+  "env": {
+    "DATABASE_URL": "@database_url",
+    "SMTP_HOST": "@smtp_host",
+    "SMTP_PORT": "@smtp_port", 
+    "SMTP_USER": "@smtp_user",
+    "SMTP_PASS": "@smtp_pass",
+    "NEXT_PUBLIC_TELEGRAM": "@next_public_telegram",
+    "NEXT_PUBLIC_EMAIL": "@next_public_email",
+    "NEXT_PUBLIC_WHATSAPP": "@next_public_whatsapp",
+    "NEXT_PUBLIC_GITHUB": "@next_public_github"
+  }
+}
